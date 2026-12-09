@@ -21,6 +21,12 @@ router.get('/artists/:country', (req, res) => {
         artist.Nationality.toLowerCase() === country
     );
 
+    if (result.length === 0) {
+        res.status(404).json({
+            error: `No data found with: ${country}`
+        });
+    } 
+    
     res.status(200).json(result);
 
 });
@@ -43,7 +49,15 @@ router.get('/artists/year/:min/:max/:country', (req, res) => {
         Number(artist.YearOfBirth) <= max
     );
 
+    if (result.length == 0) {
+        return res.status(404).json({
+            error:
+             `No data found for Country: ${country} within ${min}-${max}`
+        });
+
+    } 
     res.status(200).json(result);
+
 
 });
 
