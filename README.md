@@ -5,7 +5,7 @@
 Assignment 3 API routing using Node.js and Express.js.
 Gives access to painting, artist, and gallery data that's stored in JSON files.
 
-I hosted the app using vercel [Visit App](api-routing-psi.vercel.app)
+I hosted the app using vercel [Visit App](https://api-routing-psi.vercel.app)
 
 ## API Routes
 ### Paintings
